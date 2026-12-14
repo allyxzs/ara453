@@ -1,0 +1,2 @@
+*.go linguist-language=Go
+assets/grafico.svg linguist-generated=true
