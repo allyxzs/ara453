@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="Gráfico do ARA 453 Caderno">
+<rect width="820" height="460" fill="#7a5c3e"/>
+<rect x="36" y="20" width="752" height="420" rx="6" fill="#fdfcf4"/>
+<line x1="36" y1="52" x2="788" y2="52" stroke="#b9cfe8"/>
+<line x1="36" y1="83" x2="788" y2="83" stroke="#b9cfe8"/>
+<line x1="36" y1="114" x2="788" y2="114" stroke="#b9cfe8"/>
+<line x1="36" y1="145" x2="788" y2="145" stroke="#b9cfe8"/>
+<line x1="36" y1="176" x2="788" y2="176" stroke="#b9cfe8"/>
+<line x1="36" y1="207" x2="788" y2="207" stroke="#b9cfe8"/>
+<line x1="36" y1="238" x2="788" y2="238" stroke="#b9cfe8"/>
+<line x1="36" y1="269" x2="788" y2="269" stroke="#b9cfe8"/>
+<line x1="36" y1="300" x2="788" y2="300" stroke="#b9cfe8"/>
+<line x1="36" y1="331" x2="788" y2="331" stroke="#b9cfe8"/>
+<line x1="36" y1="362" x2="788" y2="362" stroke="#b9cfe8"/>
+<line x1="36" y1="393" x2="788" y2="393" stroke="#b9cfe8"/>
+<line x1="36" y1="424" x2="788" y2="424" stroke="#b9cfe8"/>
+<line x1="118" y1="20" x2="118" y2="440" stroke="#d64541" stroke-opacity="0.65" stroke-width="2"/>
+<line x1="123" y1="20" x2="123" y2="440" stroke="#d64541" stroke-opacity="0.4"/>
+<circle cx="94" cy="52" r="7" fill="#7a5c3e"/>
+<ellipse cx="62" cy="52" rx="30" ry="11" fill="none" stroke="#8b95a1" stroke-width="5"/>
+<circle cx="94" cy="94" r="7" fill="#7a5c3e"/>
+<ellipse cx="62" cy="94" rx="30" ry="11" fill="none" stroke="#8b95a1" stroke-width="5"/>
+<circle cx="94" cy="136" r="7" fill="#7a5c3e"/>
+<ellipse cx="62" cy="136" rx="30" ry="11" fill="none" stroke="#8b95a1" stroke-width="5"/>
+<circle cx="94" cy="178" r="7" fill="#7a5c3e"/>
+<ellipse cx="62" cy="178" rx="30" ry="11" fill="none" stroke="#8b95a1" stroke-width="5"/>
+<circle cx="94" cy="220" r="7" fill="#7a5c3e"/>
+<ellipse cx="62" cy="220" rx="30" ry="11" fill="none" stroke="#8b95a1" stroke-width="5"/>
+<circle cx="94" cy="262" r="7" fill="#7a5c3e"/>
+<ellipse cx="62" cy="262" rx="30" ry="11" fill="none" stroke="#8b95a1" stroke-width="5"/>
+<circle cx="94" cy="304" r="7" fill="#7a5c3e"/>
+<ellipse cx="62" cy="304" rx="30" ry="11" fill="none" stroke="#8b95a1" stroke-width="5"/>
+<circle cx="94" cy="346" r="7" fill="#7a5c3e"/>
+<ellipse cx="62" cy="346" rx="30" ry="11" fill="none" stroke="#8b95a1" stroke-width="5"/>
+<circle cx="94" cy="388" r="7" fill="#7a5c3e"/>
+<ellipse cx="62" cy="388" rx="30" ry="11" fill="none" stroke="#8b95a1" stroke-width="5"/>
+<circle cx="94" cy="430" r="7" fill="#7a5c3e"/>
+<ellipse cx="62" cy="430" rx="30" ry="11" fill="none" stroke="#8b95a1" stroke-width="5"/>
+<text x="146" y="72" font-family="Segoe Print, Bradley Hand, cursive" font-size="40" fill="#1e3a8a">Caderno ★ ARA 453</text>
+<text x="148" y="102" font-family="Segoe Print, Bradley Hand, cursive" font-size="19" fill="#b91c1c">Cada decisão, na sua página — 6 páginas, nota 72/100, próxima 0007</text>
+<text x="148" y="148" font-family="Georgia, serif" font-size="16" fill="#2b3245">aceita</text>
+<rect x="330" y="133" width="330" height="18" rx="9" fill="#16a34a"/>
+<text x="688" y="148" font-family="Segoe Print, cursive" font-size="19" fill="#1e3a8a">3</text>
+<text x="148" y="186" font-family="Georgia, serif" font-size="16" fill="#2b3245">proposta</text>
+<rect x="330" y="171" width="110" height="18" rx="9" fill="#d97706"/>
+<text x="688" y="186" font-family="Segoe Print, cursive" font-size="19" fill="#1e3a8a">1</text>
+<text x="148" y="224" font-family="Georgia, serif" font-size="16" fill="#2b3245">substituida</text>
+<rect x="330" y="209" width="110" height="18" rx="9" fill="#6b7280"/>
+<text x="688" y="224" font-family="Segoe Print, cursive" font-size="19" fill="#1e3a8a">1</text>
+<text x="148" y="262" font-family="Georgia, serif" font-size="16" fill="#2b3245">desconhecido</text>
+<rect x="330" y="247" width="110" height="18" rx="9" fill="#b91c1c"/>
+<text x="688" y="262" font-family="Segoe Print, cursive" font-size="19" fill="#1e3a8a">1</text>
+<text x="148" y="300" font-family="Georgia, serif" font-size="16" fill="#2b3245">achados altos</text>
+<rect x="330" y="285" width="110" height="18" rx="9" fill="#b91c1c"/>
+<text x="688" y="300" font-family="Segoe Print, cursive" font-size="19" fill="#1e3a8a">1</text>
+<text x="148" y="338" font-family="Georgia, serif" font-size="16" fill="#2b3245">achados médios</text>
+<rect x="330" y="323" width="220" height="18" rx="9" fill="#b45309"/>
+<text x="688" y="338" font-family="Segoe Print, cursive" font-size="19" fill="#1e3a8a">2</text>
+<text x="148" y="376" font-family="Georgia, serif" font-size="16" fill="#2b3245">achados baixos</text>
+<rect x="330" y="361" width="220" height="18" rx="9" fill="#5b6478"/>
+<text x="688" y="376" font-family="Segoe Print, cursive" font-size="19" fill="#1e3a8a">2</text>
+<g transform="rotate(6 690 96)">
+<rect x="612" y="76" width="156" height="40" rx="20" fill="#fde68a" stroke="#d97706" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="690" y="103" text-anchor="middle" font-family="Segoe Print, cursive" font-size="18" fill="#713f12">conferido ★</text>
+</g>
+<text x="148" y="424" font-family="Courier New, monospace" font-size="13" fill="#5b6478">gerado pelo comando grafico · examples/ · 100% local</text>
+</svg>
